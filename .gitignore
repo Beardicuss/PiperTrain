@@ -1,0 +1,58 @@
+# ==============================
+# Python / Environment
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv*/
+venv*/
+env/
+.env
+
+# ==============================
+# Piper TTS / Data & Models
+# ==============================
+# Ignore all downloaded models and heavy checkpoints
+models/
+*.ckpt
+*.onnx
+
+# Ignore data processing folders (they contain heavy audio and logs)
+dataset/wavs/
+dataset/training/
+dataset/raw/
+
+# Ignore test outputs
+*.wav
+*.mp3
+*.flac
+
+# PyTorch Lightning logs (just in case they are outside the dataset folder)
+lightning_logs/
+
+# ==============================
+# Compiled Code (monotonic_align)
+# ==============================
+*.so
+*.o
+*.pyd
+
+# ==============================
+# OS Generated Files
+# ==============================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Editors & IDEs
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
